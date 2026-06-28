@@ -1,8 +1,8 @@
-Gold Task es una aplicación web full-stack diseñada para optimizar la productividad diaria, permitiendo a los usuarios registrarse de forma segura, crear tareas, asignarles prioridades y gestionar sus pendientes de manera eficiente.
+Gold Task es una aplicación web hecha para optimizar la productividad diaria, permitiendole a los usuarios registrarse de forma segura, crear tareas, asignarles prioridades y gestionar sus pendientes de manera eficiente.
 
 # Enlace en Vivo
 
-Puedes probar la aplicación en producción aquí:https://goldtask.infinityfreeapp.com/index.php
+Puedes probar la aplicación en producción aquí: https://goldtask.infinityfreeapp.com/index.php
 
 # Tecnologías Utilizadas
 
